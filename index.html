@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protocolo 72h: o manual de sobrevivência do Terra Paralela</title>
+<meta name="description" content="O que fazer nas primeiras 72 horas de apagão, enchente, falta d'água ou qualquer crise no Brasil, com o que você já tem em casa. Do canal Terra Paralela.">
+<meta name="theme-color" content="#0a0620">
+<!-- TROCAR: coloque aqui a URL final do site (ex.: https://protocolo72h.com.br/) -->
+<link rel="canonical" href="https://SEUDOMINIO.com/">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Terra Paralela">
+<meta property="og:title" content="Protocolo 72h: o manual de sobrevivência do Terra Paralela">
+<meta property="og:description" content="Nos vídeos é &quot;e se&quot;. Aqui é &quot;quando&quot;. O que fazer nas primeiras 72 horas de qualquer crise no Brasil.">
+<!-- TROCAR: o WhatsApp/Facebook exigem URL absoluta. Troque SEUDOMINIO.com pelo seu domínio. -->
+<meta property="og:url" content="https://SEUDOMINIO.com/">
+<meta property="og:image" content="https://SEUDOMINIO.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Protocolo 72h, o manual de sobrevivência do Terra Paralela">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Protocolo 72h: o manual de sobrevivência do Terra Paralela">
+<meta name="twitter:description" content="O que fazer nas primeiras 72 horas de qualquer crise no Brasil, com o que você já tem em casa.">
+<meta name="twitter:image" content="https://SEUDOMINIO.com/assets/og.png">
+
+<link rel="preload" as="image" href="assets/planeta.svg" fetchpriority="high">
+<link rel="preload" as="image" href="assets/mockup.svg">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+<!-- Fontes: Bungee (títulos/HUD) + Nunito (texto). Carregamento sem bloquear a renderização. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:wght@400;700;900&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:wght@400;700;900&display=swap"></noscript>
+
+<script>document.documentElement.classList.add('js');</script>
+
+<style>
+:root{
+  --espaco:#0a0620; --roxo-escuro:#3a1a7a; --roxo:#6a1fc9; --lilas:#c06bff;
+  --azul:#4fc3ff; --ciano:#7ee8ff; --verde:#46d16b; --verde-agua:#2BB3A3;
+  --laranja:#ff8a3d; --amarelo:#ffd23f; --branco:#ffffff;
+  --contorno:4px solid var(--espaco);
+  --sombra:6px 6px 0 var(--roxo);
+  --raio:18px;
+  --titulo:"Bungee","Arial Black",Impact,system-ui,sans-serif;
+  --texto:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--espaco);color:var(--branco);font-family:var(--texto);font-size:1.0625rem;line-height:1.55;overflow-x:hidden}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:var(--azul)}
+a:hover{color:var(--ciano)}
+:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--amarelo);color:var(--espaco);padding:10px 16px;border:var(--contorno);border-radius:10px;font-weight:900;text-decoration:none}
+.skip:focus{top:12px}
+
+/* ---------- Céu estrelado (CSS puro) ---------- */
+body::before,body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1}
+body::before{
+  background:
+    radial-gradient(1.5px 1.5px at 20px 30px,#fff 50%,transparent 51%),
+    radial-gradient(1px 1px at 140px 90px,#fff 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 260px 170px,#fff 50%,transparent 51%),
+    radial-gradient(1px 1px at 90px 220px,#fff 50%,transparent 51%),
+    radial-gradient(1px 1px at 300px 40px,#fff 50%,transparent 51%);
+  background-size:330px 260px;opacity:.55
+}
+body::after{
+  background:
+    radial-gradient(2px 2px at 60px 120px,var(--ciano) 50%,transparent 51%),
+    radial-gradient(2px 2px at 380px 60px,#fff 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 230px 330px,var(--lilas) 50%,transparent 51%);
+  background-size:470px 400px;animation:piscar 7s ease-in-out infinite alternate
+}
+@keyframes piscar{from{opacity:.25}to{opacity:.9}}
+
+/* ---------- Layout ---------- */
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 18px}
+section{position:relative;padding:64px 0}
+.alt{background:linear-gradient(180deg,rgba(58,26,122,.55),rgba(58,26,122,.25))}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em}
+h2{font-family:var(--titulo);font-weight:400;font-size:clamp(1.6rem,6vw,2.6rem);letter-spacing:.5px}
+h3{font-weight:900;font-size:1.2rem}
+p{margin:0 0 1em}
+.lead{font-size:1.15rem;max-width:640px}
+.center{text-align:center}
+.center .lead{margin-left:auto;margin-right:auto}
+.hl{color:var(--amarelo)}
+
+/* ---------- Componentes da marca ---------- */
+.dia{display:inline-block;font-family:var(--titulo);font-size:.95rem;color:var(--amarelo);background:#000;border:3px solid var(--amarelo);border-radius:10px;padding:4px 12px;margin-bottom:16px;letter-spacing:1px}
+.virada{display:inline-block;background:var(--amarelo);color:var(--espaco);font-weight:900;text-transform:uppercase;font-size:clamp(1.15rem,4.6vw,1.8rem);padding:10px 20px;border:var(--contorno);border-radius:12px;box-shadow:var(--sombra);transform:rotate(-2deg);line-height:1.2}
+.card{background:var(--roxo-escuro);border:var(--contorno);border-radius:var(--raio);box-shadow:var(--sombra);padding:22px}
+
+.segredo{position:relative;margin:44px auto 0;max-width:760px;background:#1b0d45;border:var(--contorno);border-radius:var(--raio);box-shadow:6px 6px 0 var(--lilas);padding:22px 22px 20px 22px}
+.segredo-top{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.segredo-top svg{flex:0 0 44px;width:44px;height:44px}
+.segredo-top strong{font-family:var(--titulo);font-weight:400;color:var(--amarelo);font-size:1.05rem;letter-spacing:.5px}
+.segredo p{margin:0;font-size:1.1rem;font-weight:700}
+
+/* Botão de compra */
+.cta-box{margin-top:26px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;width:100%;max-width:440px;padding:14px 22px;background:var(--laranja);color:var(--espaco);font-family:var(--texto);font-weight:900;font-size:1.1rem;text-transform:uppercase;letter-spacing:.3px;text-decoration:none;text-align:center;line-height:1.2;border:var(--contorno);border-radius:16px;box-shadow:var(--sombra);transition:transform .12s ease,box-shadow .12s ease;animation:pulso 4s ease-in-out infinite}
+.btn:hover{color:var(--espaco);transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--roxo)}
+.btn:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--roxo)}
+.btn svg{width:22px;height:22px;flex:0 0 22px}
+@keyframes pulso{0%,84%,100%{scale:1}90%{scale:1.04}95%{scale:.99}}
+.center .btn,.cta-box.center .btn{margin-left:auto;margin-right:auto}
+.selos{font-size:.86rem;font-weight:700;color:#e4dcf5;margin:12px 0 0}
+.center .selos{text-align:center}
+
+/* HUD */
+.hud{background:rgba(10,6,32,.9);border:4px solid var(--roxo);border-radius:var(--raio);box-shadow:6px 6px 0 #000;padding:14px 16px;display:grid;gap:10px}
+.hud-row{display:grid;grid-template-columns:28px 92px 1fr 48px;align-items:center;gap:8px}
+.hud-ico{width:26px;height:26px;color:var(--c)}
+.hud-label{font-family:var(--titulo);font-size:.82rem;letter-spacing:.5px}
+.hud-track{height:16px;background:#1d1440;border:3px solid #000;border-radius:999px;overflow:hidden}
+.hud-fill{height:100%;width:100%;background:var(--c);border-radius:999px;transform-origin:left center;transform:scaleX(var(--v,1));transition:transform 1s cubic-bezier(.3,.7,.3,1)}
+.hud-pct{font-family:var(--titulo);font-size:.82rem;text-align:right;font-variant-numeric:tabular-nums}
+.hud-row.baixo .hud-pct{color:var(--laranja)}
+
+/* ---------- Faixa de topo ---------- */
+.topbar{background:var(--amarelo);color:var(--espaco);text-align:center;font-weight:900;font-size:.95rem;padding:8px 12px;border-bottom:var(--contorno);line-height:1.35}
+.topbar s{opacity:.75}
+.contador{display:inline-flex;gap:6px;align-items:center;margin-left:8px;font-family:var(--titulo);font-weight:400;font-variant-numeric:tabular-nums;background:var(--espaco);color:var(--amarelo);border-radius:8px;padding:2px 10px;white-space:nowrap}
+.contador[hidden]{display:none}
+
+/* ---------- Header ---------- */
+.site-header{padding:12px 0}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--branco);font-family:var(--titulo);font-size:1rem}
+.brand img{width:40px;height:40px;border-radius:50%}
+
+/* ---------- Hero ---------- */
+.hero{padding:22px 0 56px;overflow:hidden}
+.hero-planeta{position:absolute;width:min(130vw,760px);height:auto;top:-40px;right:-45vw;opacity:.35;z-index:-1;animation:girar 160s linear infinite;pointer-events:none}
+@keyframes girar{to{rotate:360deg}}
+.hero-grid{display:grid;gap:30px;align-items:center}
+.hero h1{font-family:var(--titulo);font-weight:400;font-size:clamp(1.75rem,7.6vw,3.3rem);line-height:1.08;text-shadow:4px 4px 0 var(--espaco);margin-bottom:16px}
+.hero h1 .hl{display:block;margin-top:6px}
+.hero .sub{font-size:1.15rem;font-weight:700;max-width:560px}
+.tagline{font-weight:900;color:var(--ciano);margin:0 0 8px}
+.hero-visual{display:grid;gap:18px}
+.hero-visual .mockup{width:100%;max-width:520px;margin:0 auto}
+.microprova{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:.92rem;color:#e4dcf5}
+.microprova img{width:28px;height:28px;border-radius:50%}
+
+/* ---------- Linha do tempo ---------- */
+.timeline{list-style:none;margin:30px 0 40px;padding:0 0 0 26px;display:grid;gap:22px;position:relative}
+.timeline::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:6px;background:var(--amarelo);border:2px solid #000;border-radius:6px}
+.timeline li{position:relative}
+.timeline li::before{content:"";position:absolute;left:-26px;top:22px;width:22px;height:22px;background:var(--laranja);border:var(--contorno);border-radius:50%}
+.timeline .data{font-family:var(--titulo);color:var(--amarelo);font-size:1.05rem;display:block;margin-bottom:6px}
+.timeline p{margin:0}
+
+/* ---------- Quiz ---------- */
+.quiz{display:grid;gap:16px;margin-top:26px}
+.quiz .hud{order:-1;padding:10px 14px;gap:6px}
+.quiz-card{background:var(--roxo-escuro);border:var(--contorno);border-radius:var(--raio);box-shadow:var(--sombra);padding:22px}
+.quiz-step{font-family:var(--titulo);color:var(--ciano);font-size:.9rem;margin-bottom:8px}
+.quiz-q{font-size:1.2rem;font-weight:900;margin-bottom:16px}
+.quiz-opts{display:grid;gap:10px}
+.opt{display:block;width:100%;text-align:left;min-height:52px;padding:12px 16px;font:700 1.02rem/1.35 var(--texto);color:var(--branco);background:#1b0d45;border:3px solid #000;border-radius:14px;box-shadow:4px 4px 0 #000;cursor:pointer;transition:transform .1s}
+.opt:hover:not(:disabled){transform:translate(-1px,-1px);background:#25125c}
+.opt:disabled{cursor:default}
+.opt.certa{background:#0f4a2a;border-color:var(--verde);color:#fff}
+.opt.errada{background:#5a1f12;border-color:var(--laranja);color:#fff}
+.opt.certa::after{content:" ✓";color:var(--verde);font-weight:900}
+.opt.errada::after{content:" ✗";color:var(--laranja);font-weight:900}
+.feedback{margin-top:14px;padding:14px;border-radius:12px;background:#0a0620;border:2px dashed var(--lilas);font-weight:700}
+.feedback[hidden]{display:none}
+.btn-sec{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:14px;padding:10px 18px;font:900 1rem var(--texto);text-transform:uppercase;color:var(--espaco);background:var(--ciano);border:3px solid #000;border-radius:12px;box-shadow:4px 4px 0 #000;cursor:pointer;text-decoration:none}
+.btn-sec:hover{color:var(--espaco);background:#a8f0ff}
+.btn-ghost{background:transparent;color:var(--branco);border-color:var(--branco);box-shadow:none}
+.btn-ghost:hover{background:rgba(255,255,255,.1);color:var(--branco)}
+.resultado .nota{font-family:var(--titulo);font-size:clamp(3rem,16vw,5rem);color:var(--amarelo);line-height:1;text-shadow:5px 5px 0 #000}
+.resultado .nota small{font-size:.35em;color:var(--branco)}
+.resultado .acoes{display:flex;flex-wrap:wrap;gap:12px}
+.copiado{display:block;margin-top:8px;color:var(--verde);font-weight:900;min-height:1.5em}
+
+/* ---------- Grades ---------- */
+.grid{display:grid;gap:22px}
+.erro h3{font-size:1.15rem}
+.erro svg{width:72px;height:72px;margin-bottom:12px}
+.erro p{margin:0;color:#eee7fb}
+
+.modulo{background:var(--roxo-escuro);border:var(--contorno);border-radius:var(--raio);box-shadow:var(--sombra);padding:18px}
+.modulo-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.modulo-top strong{font-family:var(--titulo);font-weight:400;font-size:1.05rem;color:var(--c);background:var(--espaco);border-radius:8px;padding:2px 10px}
+.modulo-top span{font-family:var(--titulo);font-size:.8rem}
+.modulo .hud-track{margin-bottom:12px}
+.modulo p{margin:0}
+.extra{margin-top:22px;font-weight:700;color:#e4dcf5}
+
+/* Solução */
+.solucao-grid{display:grid;gap:30px;align-items:center}
+
+/* Inventário de bônus */
+.inventario{display:grid;gap:16px;margin-top:28px;grid-template-columns:1fr}
+.slot{display:grid;grid-template-columns:72px 1fr;gap:14px;align-items:center;background:#1b0d45;border:var(--contorno);border-radius:var(--raio);box-shadow:var(--sombra);padding:16px;position:relative}
+.slot::after{content:"NOVO ITEM";position:absolute;top:-12px;right:12px;font-family:var(--titulo);font-size:.7rem;background:var(--verde);color:var(--espaco);border:3px solid #000;border-radius:8px;padding:1px 8px}
+.slot-ico{width:72px;height:72px;background:var(--roxo-escuro);border:3px solid #000;border-radius:14px;display:grid;place-items:center}
+.slot-ico svg{width:46px;height:46px}
+.slot h3{margin:0 0 4px;font-size:1.05rem}
+.slot p{margin:0 0 6px;font-size:.98rem;color:#eee7fb}
+.slot .valor{font-weight:900;font-size:.95rem}
+.slot .valor s{color:#d6cdea;margin-right:6px}
+.slot .valor b{color:var(--verde)}
+.js .slot{opacity:0;transform:translateY(18px) scale(.96);transition:opacity .45s ease,transform .45s cubic-bezier(.3,1.4,.5,1)}
+.js .inventario.aberto .slot{opacity:1;transform:none}
+
+/* Para quem é */
+.lista{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.lista li{display:grid;grid-template-columns:30px 1fr;gap:8px;font-weight:700}
+.lista .ic{font-weight:900;font-size:1.15rem;line-height:1.35}
+.sim .ic{color:var(--verde)}
+.nao .ic{color:var(--laranja)}
+.nao{background:#1b0d45}
+
+/* Quem fez */
+.autor{display:grid;gap:22px;align-items:center}
+.autor img{width:140px;height:140px;border-radius:50%;border:var(--contorno);box-shadow:var(--sombra)}
+.assinatura{font-weight:900;color:var(--amarelo)}
+
+/* Prova social */
+.depo{background:#fff;color:#0a0620;border:var(--contorno);border-radius:var(--raio);box-shadow:var(--sombra);padding:16px}
+.depo img{border-radius:10px;margin-bottom:10px}
+.depo cite{font-style:normal;font-weight:900}
+.referencias{text-align:center;font-weight:700;color:#e4dcf5;padding:26px 0;border-top:2px dashed rgba(192,107,255,.5);border-bottom:2px dashed rgba(192,107,255,.5)}
+.referencias strong{color:var(--branco)}
+.referencias small{display:block;margin-top:6px;font-weight:400;font-size:.85rem}
+
+/* Oferta */
+.oferta-card{max-width:760px;margin:30px auto 0;background:var(--roxo-escuro);border:6px solid var(--amarelo);outline:4px solid var(--espaco);border-radius:24px;box-shadow:10px 10px 0 var(--roxo);padding:24px 18px}
+.oferta-card .mockup{width:100%;max-width:420px;margin:0 auto 10px}
+.itens{list-style:none;margin:0 0 18px;padding:0}
+.itens li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:2px dashed rgba(255,255,255,.25);font-weight:700}
+.itens li span:last-child{white-space:nowrap;color:#e4dcf5}
+.itens li.total{border-bottom:0;font-weight:900;font-size:1.1rem}
+.itens li.total s{color:#e4dcf5}
+.preco{text-align:center;margin:8px 0 4px}
+.preco .de{display:block;font-weight:900;font-size:1.05rem}
+.preco .por{display:block;font-family:var(--titulo);color:var(--amarelo);font-size:clamp(3.6rem,20vw,6rem);line-height:1;text-shadow:6px 6px 0 var(--espaco);margin:6px 0}
+.preco .por small{font-size:.38em;vertical-align:.9em;margin-right:4px}
+.preco .parc{display:block;font-weight:700}
+.comparacao{text-align:center;font-weight:700;color:var(--ciano);margin:14px 0 0}
+.bump{text-align:center;font-size:.95rem;margin:16px 0 0;color:#e4dcf5}
+.selos-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px}
+.selo{display:inline-flex;align-items:center;gap:6px;font-weight:900;font-size:.85rem;background:#0a0620;border:2px solid var(--lilas);border-radius:999px;padding:6px 12px}
+.selo svg{width:18px;height:18px}
+
+/* Garantia */
+.garantia{display:grid;gap:24px;align-items:center}
+.garantia img{width:240px;height:240px;margin:0 auto}
+
+/* FAQ */
+.faq{max-width:800px;margin:26px auto 0;display:grid;gap:14px}
+.faq details{background:var(--roxo-escuro);border:var(--contorno);border-radius:16px;box-shadow:4px 4px 0 var(--espaco)}
+.faq summary{cursor:pointer;list-style:none;padding:16px 50px 16px 18px;font-weight:900;font-size:1.05rem;position:relative;min-height:56px;display:flex;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:16px;top:50%;translate:0 -50%;font-family:var(--titulo);color:var(--amarelo);font-size:1.4rem}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 18px 16px;margin:0}
+
+/* Fechamento */
+.fechamento .hud{max-width:520px;margin:26px auto 0}
+
+/* Rodapé */
+footer{padding:44px 0 120px;border-top:var(--contorno);background:#060314;font-size:.95rem}
+footer .wrap{display:grid;gap:16px}
+.foot-brand{display:flex;align-items:center;gap:10px;font-family:var(--titulo)}
+.foot-brand img{width:44px;height:44px;border-radius:50%}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 18px}
+.foot-links a{display:inline-block;padding:8px 0}
+.aviso{color:#e4dcf5}
+.wa[hidden]{display:none}
+
+/* Barra fixa (celular) */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--espaco);border-top:4px solid var(--amarelo);transform:translateY(110%);transition:transform .3s ease;visibility:hidden}
+.sticky.on{transform:none;visibility:visible}
+.sticky-preco{flex:0 0 auto;line-height:1.1}
+.sticky-preco s{font-size:.8rem;color:#e4dcf5}
+.sticky-preco b{display:block;font-family:var(--titulo);font-weight:400;color:var(--amarelo);font-size:1.4rem}
+.sticky .btn{flex:1;min-height:52px;font-size:.88rem;padding:8px 10px;box-shadow:4px 4px 0 #000;border-width:3px;animation:none}
+
+/* ---------- Breakpoints ---------- */
+@media (min-width:600px){
+  .inventario{grid-template-columns:1fr 1fr}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:1fr 1fr}
+  .oferta-card{padding:32px}
+}
+@media (min-width:768px){
+  section{padding:88px 0}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .sticky{display:none}
+  footer{padding-bottom:44px}
+  .autor{grid-template-columns:160px 1fr}
+  .autor img{width:160px;height:160px}
+  .garantia{grid-template-columns:260px 1fr}
+  .quiz{grid-template-columns:1fr 300px;align-items:start}
+  .quiz .hud{order:0;position:sticky;top:20px;padding:14px 16px;gap:10px}
+  .hero-planeta{right:-260px;top:-60px}
+}
+@media (min-width:1024px){
+  .hero{padding:40px 0 90px}
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  .solucao-grid{grid-template-columns:.9fr 1.1fr}
+  .grid-4{grid-template-columns:repeat(4,1fr)}
+  .inventario{grid-template-columns:repeat(3,1fr)}
+  .timeline{grid-template-columns:repeat(4,1fr);padding:34px 0 0;gap:18px}
+  .timeline::before{left:0;right:0;top:6px;bottom:auto;width:auto;height:6px}
+  .timeline li::before{left:22px;top:-38px}
+  .hero-planeta{right:-180px;top:-120px;width:820px}
+}
+@media (max-width:440px){
+  .btn{font-size:1rem;gap:8px;padding:12px 14px;letter-spacing:0}
+}
+@media (max-width:380px){
+  .hud-row{grid-template-columns:24px 78px 1fr 44px;gap:6px}
+  .hud-label,.hud-pct{font-size:.72rem}
+  .btn{font-size:1rem;padding:12px 14px}
+}
+
+/* ---------- Movimento reduzido ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .slot{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Ícones reutilizados (sprite SVG) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-agua" viewBox="0 0 32 32"><path d="M16 3C12 9 7 14 7 20a9 9 0 0 0 18 0c0-6-5-11-9-17z" fill="currentColor" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/><path d="M12 20a4 4 0 0 0 4 4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-comida" viewBox="0 0 32 32"><rect x="6" y="8" width="20" height="20" rx="4" fill="currentColor" stroke="#000" stroke-width="2.5"/><path d="M6 14h20M6 22h20" stroke="#000" stroke-width="2.5"/><rect x="9" y="4" width="14" height="5" rx="2" fill="#fff" stroke="#000" stroke-width="2.5"/></symbol>
+  <symbol id="i-energia" viewBox="0 0 32 32"><path d="M18 2 6 18h8l-2 12 14-17h-9z" fill="currentColor" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-sinal" viewBox="0 0 32 32"><g fill="currentColor" stroke="#000" stroke-width="2.5"><rect x="3" y="20" width="5" height="9" rx="1.5"/><rect x="10" y="15" width="5" height="14" rx="1.5"/><rect x="17" y="9" width="5" height="20" rx="1.5"/><rect x="24" y="3" width="5" height="26" rx="1.5"/></g></symbol>
+  <symbol id="i-cadeado" viewBox="0 0 48 48"><path d="M14 22v-8a10 10 0 0 1 19.5-3" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round"/><path d="M14 22v-8a10 10 0 0 1 19.5-3" fill="none" stroke="#7ee8ff" stroke-width="3.5" stroke-linecap="round"/><rect x="7" y="21" width="34" height="24" rx="6" fill="#ffd23f" stroke="#000" stroke-width="3.5"/><circle cx="24" cy="31" r="3.5" fill="#000"/><path d="M24 33v5" stroke="#000" stroke-width="3.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 10.5a2 2 0 0 0 2 1.5H18a2 2 0 0 0 2-1.6L21.5 8H7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.8" fill="currentColor"/><circle cx="17" cy="20" r="1.8" fill="currentColor"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#46d16b" stroke="#000" stroke-width="2"/><path d="m7 12 3.5 3.5L17 9" fill="none" stroke="#000" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z" fill="#ffd23f" stroke="#000" stroke-width="2"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-raio" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z" fill="#7ee8ff" stroke="#000" stroke-width="2" stroke-linejoin="round"/></symbol>
+</svg>
+
+<!-- 0. Faixa de topo -->
+<div class="topbar" role="region" aria-label="Oferta de lançamento">
+  🎁 <span data-topbar-rotulo>Preço de lançamento</span>: de <s>R$&nbsp;<span data-preco="de">232</span></s> por <strong>R$&nbsp;<span data-preco="por">37</span></strong>
+  <span class="contador" data-contador hidden>termina em <span data-contador-tempo>--</span></span>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#topo"><img src="assets/logo.svg" width="40" height="40" alt="">Terra Paralela</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- 1. HERO · DIA 0 -->
+<section class="hero" id="topo" aria-labelledby="h-hero" data-hero>
+  <img class="hero-planeta" src="assets/planeta.svg" width="680" height="680" alt="" aria-hidden="true">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="dia">DIA 0 · 06:12</span>
+      <!-- CONFERIR: "10 fins do mundo" — confirme quantos episódios "E se...?" já estão publicados no canal -->
+      <h1 id="h-hero">No Terra Paralela você já sobreviveu a 10&nbsp;fins do mundo. <span class="hl">Mas e no mundo real?</span></h1>
+      <p class="sub">O manual de 72 horas para sua família atravessar apagão, enchente, falta d'água ou qualquer crise no Brasil, com o que você já tem em casa.</p>
+      <p class="tagline">Nos vídeos é "e se". Aqui é "quando".</p>
+      <div class="cta-box">
+        <a class="btn" href="#oferta" data-buy><svg aria-hidden="true"><use href="#i-cart"/></svg>QUERO MEU PROTOCOLO 72H</a>
+        <p class="selos">Acesso imediato · Garantia de 7 dias · Pagamento seguro</p>
+      </div>
+      <p class="microprova"><img src="assets/logo.svg" width="28" height="28" alt="">
+        <!-- TROCAR por número real de views/inscritos (ex.: "assistidas por mais de 1,2 milhão de pessoas") -->
+        <span>Do canal Terra Paralela · animações "E se...?" assistidas por milhares de brasileiros</span>
+      </p>
+    </div>
+    <div class="hero-visual">
+      <div class="hud" data-hud="hero" role="group" aria-label="Seus recursos no DIA 0">
+        <div class="hud-row" style="--c:var(--verde-agua)" data-k="agua"><svg class="hud-ico" aria-hidden="true"><use href="#i-agua"/></svg><span class="hud-label">ÁGUA</span><div class="hud-track"><div class="hud-fill"></div></div><span class="hud-pct">100%</span></div>
+        <div class="hud-row" style="--c:var(--verde)" data-k="comida"><svg class="hud-ico" aria-hidden="true"><use href="#i-comida"/></svg><span class="hud-label">COMIDA</span><div class="hud-track"><div class="hud-fill"></div></div><span class="hud-pct">100%</span></div>
+        <div class="hud-row" style="--c:var(--amarelo)" data-k="energia"><svg class="hud-ico" aria-hidden="true"><use href="#i-energia"/></svg><span class="hud-label">ENERGIA</span><div class="hud-track"><div class="hud-fill"></div></div><span class="hud-pct">100%</span></div>
+        <div class="hud-row" style="--c:var(--azul)" data-k="sinal"><svg class="hud-ico" aria-hidden="true"><use href="#i-sinal"/></svg><span class="hud-label">SINAL</span><div class="hud-track"><div class="hud-fill"></div></div><span class="hud-pct">100%</span></div>
+      </div>
+      <img class="mockup" src="assets/mockup.svg" width="640" height="570" fetchpriority="high" alt="Celular com a capa do e-book Protocolo 72h, as folhas dos bônus em leque e o Cartão de Emergência da Família">
+    </div>
+  </div>
+</section>
+
+<!-- 2. O GANCHO -->
+<section class="alt" aria-labelledby="h-gancho">
+  <div class="wrap">
+    <span class="dia">DIA 0 · 06:15</span>
+    <h2 id="h-gancho">Isso não é ficção</h2>
+    <p class="lead">Nos episódios, a gente inventa o mundo. Aqui, não precisou. Tudo isso já aconteceu no Brasil.</p>
+    <ol class="timeline">
+      <li class="card"><span class="data">2014–2015</span><p><strong>Crise hídrica em São Paulo.</strong> Racionamento e torneiras secas.</p></li>
+      <li class="card"><span class="data">MAIO DE 2018</span><p><strong>Greve dos caminhoneiros.</strong> Postos e mercados desabastecidos em poucos dias.</p></li>
+      <li class="card"><span class="data">15 AGO 2023</span><p><strong>Apagão nacional.</strong> Atingiu 25 estados e o Distrito Federal.</p></li>
+      <li class="card"><span class="data">MAIO DE 2024</span><p><strong>Enchentes no Rio Grande do Sul.</strong> Cidades sem água, luz e sinal por dias.</p></li>
+    </ol>
+    <div class="center"><p class="virada">A pergunta não é se. É quando.</p></div>
+  </div>
+</section>
+
+<!-- 3. TESTE INTERATIVO -->
+<section id="teste" aria-labelledby="h-teste">
+  <div class="wrap">
+    <span class="dia">DIA 0 · 06:20</span>
+    <h2 id="h-teste">Você sobreviveria 72 horas?</h2>
+    <p class="lead">3 perguntas. 1 minuto. Cada resposta mexe no seu HUD. Vamos ver até que dia você chega.</p>
+    <!-- CONFERIR com fontes oficiais: geladeira ~4 h (FDA/USDA e Anvisa), água ~4 L/pessoa/dia (recomendação Cruz Vermelha/FEMA: ~1 galão) -->
+    <div class="quiz">
+      <div class="quiz-card" data-quiz aria-live="polite">
+        <noscript><p>O teste precisa de JavaScript ativado. Mas a oferta está logo abaixo.</p></noscript>
+      </div>
+      <div class="hud" data-hud="quiz" role="group" aria-label="Seu HUD no teste">
+        <div class="hud-row" style="--c:var(--verde-agua)" data-k="agua"><svg class="hud-ico" aria-hidden="true"><use href="#i-agua"/></svg><span class="hud-label">ÁGUA</span><div class="hud-track"><div class="hud-fill"></div></div><span class="hud-pct">50%</span></div>
+        <div class="hud-row" style="--c:var(--verde)" data-k="comida"><svg class="hud-ico" aria-hidden="true"><use href="#i-comida"/></svg><span class="hud-label">COMIDA</span><div class="hud-track"><div class="hud-fill"></div></div><span class="hud-pct">50%</span></div>
+        <div class="hud-row" style="--c:var(--amarelo)" data-k="energia"><svg class="hud-ico" aria-hidden="true"><use href="#i-energia"/></svg><span class="hud-label">ENERGIA</span><div class="hud-track"><div class="hud-fill"></div></div><span class="hud-pct">50%</span></div>
+        <div class="hud-row" style="--c:var(--azul)" data-k="sinal"><svg class="hud-ico" aria-hidden="true"><use href="#i-sinal"/></svg><span class="hud-label">SINAL</span><div class="hud-track"><div class="hud-fill"></div></div><span class="hud-pct">50%</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. O PROBLEMA · DIA 1 -->
+<section class="alt" aria-labelledby="h-problema">
+  <div class="wrap">
+    <span class="dia">DIA 1 · 20:00</span>
+    <h2 id="h-problema">DIA 1: o que todo mundo faz <span class="hl">(e piora tudo)</span></h2>
+    <p class="lead">A luz cai. O celular pisca. E quase todo mundo reage do mesmo jeito.</p>
+    <div class="grid grid-3" style="margin-top:26px">
+      <article class="card erro">
+        <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="4" y="4" width="64" height="64" rx="16" fill="#ff8a3d" stroke="#000" stroke-width="4"/><path d="M16 22h6l5 22h22l5-16H25" fill="none" stroke="#000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="52" r="3.5" fill="#000"/><circle cx="46" cy="52" r="3.5" fill="#000"/></svg>
+        <h3>Correr pro mercado quando já acabou.</h3>
+        <p>Fila, prateleira vazia e preço lá em cima. Quem se prepara antes não precisa disputar o último fardo de água.</p>
+      </article>
+      <article class="card erro">
+        <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="4" y="4" width="64" height="64" rx="16" fill="#4fc3ff" stroke="#000" stroke-width="4"/><rect x="24" y="14" width="24" height="44" rx="5" fill="#fff" stroke="#000" stroke-width="4"/><rect x="29" y="47" width="14" height="6" rx="2" fill="#ff8a3d"/><path d="M33 10h6" stroke="#000" stroke-width="4" stroke-linecap="round"/></svg>
+        <h3>Gastar a bateria do celular nas primeiras 2 horas.</h3>
+        <p>Vídeo, rede social, ligação atrás de ligação. Quando a notícia importante chega, o celular já apagou.</p>
+      </article>
+      <article class="card erro">
+        <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="4" y="4" width="64" height="64" rx="16" fill="#ffd23f" stroke="#000" stroke-width="4"/><rect x="30" y="34" width="12" height="24" rx="2" fill="#fff" stroke="#000" stroke-width="4"/><path d="M36 14c-6 7-6 12 0 16 6-4 6-9 0-16z" fill="#ff8a3d" stroke="#000" stroke-width="3.5" stroke-linejoin="round"/><path d="M50 12v46M56 12v46" stroke="#c06bff" stroke-width="4" stroke-linecap="round"/></svg>
+        <h3>Acender vela perto da cortina. Ligar gerador dentro de casa.</h3>
+        <p>Fogo e monóxido de carbono transformam um apagão em tragédia. É o erro mais perigoso da lista.</p>
+      </article>
+    </div>
+    <aside class="segredo" aria-label="O que ninguém te conta">
+      <div class="segredo-top"><svg aria-hidden="true"><use href="#i-cadeado"/></svg><strong>O QUE NINGUÉM TE CONTA</strong></div>
+      <p>Num apagão, a caixa-d'água do seu prédio pode secar em horas. A bomba que enche a caixa também é elétrica.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 5. A SOLUÇÃO -->
+<section aria-labelledby="h-solucao">
+  <div class="wrap solucao-grid">
+    <img class="mockup" src="assets/mockup.svg" width="640" height="570" loading="lazy" alt="Mockup do Protocolo 72h com o e-book no celular e os bônus">
+    <div>
+      <span class="dia">DIA 1 · 21:00</span>
+      <h2 id="h-solucao">Apresentando o <span class="hl">Protocolo 72h</span></h2>
+      <p>Um manual ilustrado de cerca de 80 páginas, feito para ler no celular.</p>
+      <p>Ele mostra o que fazer nas primeiras 72 horas de qualquer crise. Passo a passo, com o que você já tem em casa.</p>
+      <p><strong>Por que 72 horas?</strong> É o prazo que a Defesa Civil e a Cruz Vermelha usam como referência. É o tempo que sua família pode precisar se virar sozinha até a ajuda chegar.</p>
+      <p><strong>E por que é diferente?</strong> Ele é escrito como um episódio do Terra Paralela. Você vive cada cenário antes de aprender o que fazer.</p>
+      <div class="cta-box">
+        <a class="btn" href="#oferta" data-buy><svg aria-hidden="true"><use href="#i-cart"/></svg>QUERO MEU PROTOCOLO 72H</a>
+        <p class="selos">Acesso imediato · Garantia de 7 dias · Pagamento seguro</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. O QUE TEM DENTRO · DIA 2 -->
+<section class="alt" aria-labelledby="h-dentro">
+  <div class="wrap">
+    <span class="dia">DIA 2 · 08:00</span>
+    <h2 id="h-dentro">DIA 2: o seu <span class="hl">HUD completo</span></h2>
+    <p class="lead">Cada parte do e-book enche uma barra. No fim, você sabe o que fazer com cada uma.</p>
+    <div class="grid grid-4" style="margin-top:26px">
+      <article class="modulo" style="--c:var(--verde-agua)"><div class="modulo-top"><strong>ÁGUA</strong><span>100%</span></div><div class="hud-track"><div class="hud-fill"></div></div><p>Quanto guardar, onde e como tratar com o que tem em casa.</p></article>
+      <article class="modulo" style="--c:var(--verde)"><div class="modulo-top"><strong>COMIDA</strong><span>100%</span></div><div class="hud-track"><div class="hud-fill"></div></div><p>A despensa que não estraga e o que jogar fora quando a geladeira desliga.</p></article>
+      <article class="modulo" style="--c:var(--amarelo)"><div class="modulo-top"><strong>ENERGIA</strong><span>100%</span></div><div class="hud-track"><div class="hud-fill"></div></div><p>Luz e celular carregados por 3 dias, sem risco de incêndio.</p></article>
+      <article class="modulo" style="--c:var(--azul)"><div class="modulo-top"><strong>SINAL</strong><span>100%</span></div><div class="hud-track"><div class="hud-fill"></div></div><p>O plano da família para quando internet e celular caem.</p></article>
+      <article class="modulo" style="--c:var(--lilas)"><div class="modulo-top"><strong>SAÚDE</strong><span>100%</span></div><div class="hud-track"><div class="hud-fill"></div></div><p>A farmácia de casa, o calor extremo e a higiene sem água.</p></article>
+      <article class="modulo" style="--c:var(--verde)"><div class="modulo-top"><strong>DINHEIRO</strong><span>100%</span></div><div class="hud-track"><div class="hud-fill"></div></div><p>Quando o Pix cai: quanto ter em espécie e onde guardar documentos.</p></article>
+      <article class="modulo" style="--c:var(--laranja)"><div class="modulo-top"><strong>7 CENÁRIOS</strong><span>100%</span></div><div class="hud-track"><div class="hud-fill"></div></div><p>1 página de passo a passo para cada crise brasileira: enchente, apagão, seca, calor e mais.</p></article>
+      <article class="modulo" style="--c:var(--ciano)"><div class="modulo-top"><strong>FAMÍLIA</strong><span>100%</span></div><div class="hud-track"><div class="hud-fill"></div></div><p>Crianças, idosos e pets: o que muda para cada um.</p></article>
+    </div>
+    <p class="extra">+ <strong>DIA 0</strong>, o teste dos 5 minutos para ver onde sua casa está hoje. + <strong>DEPOIS</strong>, o que fazer do DIA 4 em diante.</p>
+    <aside class="segredo" aria-label="O que ninguém te conta">
+      <div class="segredo-top"><svg aria-hidden="true"><use href="#i-cadeado"/></svg><strong>O QUE NINGUÉM TE CONTA</strong></div>
+      <p>Num desastre, o SMS costuma chegar quando a ligação não completa. Mensagem curta usa muito menos da rede.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 7. BÔNUS -->
+<section aria-labelledby="h-bonus">
+  <div class="wrap">
+    <span class="dia">DIA 2 · 14:00</span>
+    <h2 id="h-bonus">Itens <span class="hl">desbloqueados</span></h2>
+    <p class="lead">Junto com o e-book, 5 itens entram no seu inventário. Sem custo extra.</p>
+    <div class="inventario" data-inventario>
+      <article class="slot"><div class="slot-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="12" width="40" height="26" rx="13" fill="#c06bff" stroke="#000" stroke-width="3.5"/><path d="M15 20v10M10 25h10" stroke="#000" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="22" r="3" fill="#ffd23f" stroke="#000" stroke-width="2"/><circle cx="37" cy="28" r="3" fill="#46d16b" stroke="#000" stroke-width="2"/></svg></div>
+        <div><h3>Simulador "Você Sobreviveria?"</h3><p>10 decisões numa crise. O HUD sobe e desce. No fim, sua nota.</p><p class="valor"><s>R$ 37</s> <b>GRÁTIS</b></p></div></article>
+      <article class="slot"><div class="slot-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v-3a7 7 0 0 1 14 0v3" fill="none" stroke="#000" stroke-width="3.5"/><rect x="8" y="12" width="32" height="32" rx="9" fill="#46d16b" stroke="#000" stroke-width="3.5"/><rect x="15" y="26" width="18" height="11" rx="3" fill="#ffd23f" stroke="#000" stroke-width="3"/></svg></div>
+        <div><h3>Checklist Mochila 72h</h3><p>3 níveis: R$ 0, até R$ 150 e até R$ 500.</p><p class="valor"><s>R$ 27</s> <b>GRÁTIS</b></p></div></article>
+      <article class="slot"><div class="slot-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="10" width="40" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="3.5"/><path d="M4 18h40" stroke="#000" stroke-width="3.5"/><rect x="6" y="11.5" width="36" height="5" fill="#ff8a3d"/><path d="M11 25h14M11 31h20" stroke="#3a1a7a" stroke-width="3" stroke-linecap="round"/></svg></div>
+        <div><h3>Cartão de Emergência da Família</h3><p>Preenchível, em tamanho carteira e geladeira.</p><p class="valor"><s>R$ 17</s> <b>GRÁTIS</b></p></div></article>
+      <article class="slot"><div class="slot-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="6" fill="#fff" stroke="#000" stroke-width="3.5"/><path d="M6 17h36M6 28h36M18 6v36M30 6v36" stroke="#000" stroke-width="2.5"/><rect x="31" y="29" width="9.5" height="11" fill="#ff8a3d"/></svg></div>
+        <div><h3>Planilha do Estoque Rotativo</h3><p>No Google Sheets. Avisa o que vai vencer antes de estragar.</p><p class="valor"><s>R$ 27</s> <b>GRÁTIS</b></p></div></article>
+      <article class="slot"><div class="slot-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 16 34 6" stroke="#000" stroke-width="3.5" stroke-linecap="round"/><rect x="5" y="16" width="38" height="26" rx="6" fill="#4fc3ff" stroke="#000" stroke-width="3.5"/><circle cx="16" cy="29" r="6" fill="#fff" stroke="#000" stroke-width="3"/><path d="M28 24h10M28 30h10M28 36h6" stroke="#000" stroke-width="3" stroke-linecap="round"/></svg></div>
+        <div><h3>Guia Comunicação Sem Internet</h3><p>Rádio a pilha, apps offline e introdução ao radioamadorismo.</p><p class="valor"><s>R$ 27</s> <b>GRÁTIS</b></p></div></article>
+    </div>
+    <div class="cta-box center">
+      <a class="btn" href="#oferta" data-buy><svg aria-hidden="true"><use href="#i-cart"/></svg>QUERO MEU PROTOCOLO 72H</a>
+      <p class="selos">Acesso imediato · Garantia de 7 dias · Pagamento seguro</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. PARA QUEM É / NÃO É -->
+<section class="alt" aria-labelledby="h-praquem">
+  <div class="wrap">
+    <span class="dia">DIA 2 · 18:00</span>
+    <h2 id="h-praquem">Pra quem é (e pra quem não é)</h2>
+    <div class="grid grid-2" style="margin-top:26px">
+      <div class="card sim">
+        <h3>✅ É para você se…</h3>
+        <ul class="lista">
+          <li><span class="ic" aria-hidden="true">✓</span>Você mora numa cidade sujeita a enchente, apagão ou falta d'água.</li>
+          <li><span class="ic" aria-hidden="true">✓</span>Você é pai ou mãe e quer um plano simples para a casa.</li>
+          <li><span class="ic" aria-hidden="true">✓</span>Você cuida de um idoso.</li>
+          <li><span class="ic" aria-hidden="true">✓</span>Você é fã do canal e quer levar o "e se" para a vida real.</li>
+          <li><span class="ic" aria-hidden="true">✓</span>Você quer se preparar gastando pouco (ou nada).</li>
+        </ul>
+      </div>
+      <div class="card nao">
+        <h3>❌ Não é para você se…</h3>
+        <ul class="lista">
+          <li><span class="ic" aria-hidden="true">✗</span>Você procura bunker, armas ou teoria da conspiração.</li>
+          <li><span class="ic" aria-hidden="true">✗</span>Você quer substituir a orientação da Defesa Civil. Este manual soma, não substitui.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. QUEM FEZ -->
+<section aria-labelledby="h-autor">
+  <div class="wrap">
+    <span class="dia">DIA 2 · 20:00</span>
+    <h2 id="h-autor">Do canal <span class="hl">Terra Paralela</span></h2>
+    <div class="autor">
+      <!-- TROCAR: foto/avatar do criador (WebP quadrado, ~320 px) -->
+      <img src="assets/logo.webp" width="160" height="160" loading="lazy" alt="Logo do canal Terra Paralela">
+      <div>
+        <p>Para cada episódio do canal, eu pesquiso a crise de verdade por trás da ficção. Apagão, seca, calor extremo, internet fora.</p>
+        <p>E fui percebendo uma coisa. Quase ninguém sabe o que fazer quando isso acontece de verdade. Nem eu sabia, no começo.</p>
+        <p>O Protocolo 72h é o que eu queria ter lido antes. Tudo o que aprendi, organizado para você aplicar em casa.</p>
+        <!-- TROCAR: nome do criador e número real do canal (inscritos/views) -->
+        <p class="assinatura">— Criador do Terra Paralela</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. PROVA SOCIAL
+     Para ATIVAR os depoimentos:
+     1) Preencha os 3 slots abaixo com comentários REAIS (com permissão do autor).
+     2) Salve o print em assets/ (WebP, ~600 px de largura) e troque src/width/height.
+     3) Remova o atributo "hidden" da <section id="depoimentos">.
+     Nunca invente depoimentos. -->
+<section id="depoimentos" class="alt" aria-labelledby="h-depo" hidden>
+  <div class="wrap">
+    <h2 id="h-depo">Quem já assiste</h2>
+    <div class="grid grid-3" style="margin-top:26px">
+      <!-- INSERIR comentário real com permissão -->
+      <figure class="depo" style="margin:0">
+        <img src="assets/depoimento-1.webp" width="600" height="300" loading="lazy" alt="Print do comentário no YouTube">
+        <figcaption><cite>Nome</cite> · Cidade/UF</figcaption>
+      </figure>
+      <!-- INSERIR comentário real com permissão -->
+      <figure class="depo" style="margin:0">
+        <img src="assets/depoimento-2.webp" width="600" height="300" loading="lazy" alt="Print do comentário no YouTube">
+        <figcaption><cite>Nome</cite> · Cidade/UF</figcaption>
+      </figure>
+      <!-- INSERIR comentário real com permissão -->
+      <figure class="depo" style="margin:0">
+        <img src="assets/depoimento-3.webp" width="600" height="300" loading="lazy" alt="Print do comentário no YouTube">
+        <figcaption><cite>Nome</cite> · Cidade/UF</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<div class="wrap">
+  <p class="referencias"><strong>Baseado em orientações de:</strong> Defesa Civil · Ministério da Saúde · Cruz Vermelha
+    <small>Material independente, sem vínculo ou parceria com essas instituições.</small></p>
+</div>
+
+<!-- 11. OFERTA · DIA 3 -->
+<section id="oferta" aria-labelledby="h-oferta" data-oferta>
+  <div class="wrap center">
+    <span class="dia">DIA 3 · 09:00</span>
+    <h2 id="h-oferta">DIA 3: hora de <span class="hl">decidir</span></h2>
+    <div class="oferta-card">
+      <img class="mockup" src="assets/mockup.svg" width="640" height="570" loading="lazy" alt="Tudo o que você recebe: e-book Protocolo 72h e os 5 bônus">
+      <ul class="itens" style="text-align:left">
+        <li><span>📘 E-book Protocolo 72h (~80 páginas)</span><span>R$ 97</span></li>
+        <li><span>🎮 Simulador "Você Sobreviveria?"</span><span>R$ 37</span></li>
+        <li><span>🎒 Checklist Mochila 72h</span><span>R$ 27</span></li>
+        <li><span>🪪 Cartão de Emergência da Família</span><span>R$ 17</span></li>
+        <li><span>📊 Planilha do Estoque Rotativo</span><span>R$ 27</span></li>
+        <li><span>📻 Guia Comunicação Sem Internet</span><span>R$ 27</span></li>
+        <li class="total"><span>Valor total</span><span><s>R$ <span data-preco="de">232</span></s></span></li>
+      </ul>
+      <p class="preco">
+        <span class="de">Hoje, tudo por:</span>
+        <span class="por"><small>R$</small><span data-preco="por">37</span></span>
+        <span class="parc">à vista ou <span data-preco="parcelas">6x de R$ 6,90</span> no cartão</span>
+      </p>
+      <!-- CONFERIR preço médio do galão de 20 L na sua região (a conta usa preço ÷ 12 meses) -->
+      <p class="comparacao">Dá <span data-preco="mes">R$ 3,08</span> por mês durante um ano. Menos que um galão de água de 20 L por mês.</p>
+      <div class="cta-box center">
+        <a class="btn" href="#oferta" data-buy><svg aria-hidden="true"><use href="#i-cart"/></svg>QUERO MEU PROTOCOLO 72H</a>
+      </div>
+      <div class="selos-grid">
+        <span class="selo"><svg aria-hidden="true"><use href="#i-escudo"/></svg>Compra segura</span>
+        <span class="selo"><svg aria-hidden="true"><use href="#i-raio"/></svg>Acesso imediato</span>
+        <span class="selo"><svg aria-hidden="true"><use href="#i-check"/></svg>Garantia de 7 dias</span>
+      </div>
+      <p class="bump">No checkout você ainda pode adicionar o <strong>Pack Família Preparada</strong> (HQ e atividades para crianças) por R$ 17.</p>
+    </div>
+    <aside class="segredo" aria-label="O que ninguém te conta" style="text-align:left">
+      <div class="segredo-top"><svg aria-hidden="true"><use href="#i-cadeado"/></svg><strong>O QUE NINGUÉM TE CONTA</strong></div>
+      <p>Você pode montar uma mochila de 72 horas gastando R$ 0, só com o que já tem em casa. O checklist mostra como.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 12. GARANTIA -->
+<section class="alt" aria-labelledby="h-garantia">
+  <div class="wrap garantia">
+    <img src="assets/selo-garantia.svg" width="240" height="240" loading="lazy" alt="Selo Garantia DIA 7: 7 dias, 100% do seu dinheiro de volta">
+    <div>
+      <span class="dia">DIA 3 · 12:00</span>
+      <h2 id="h-garantia">Garantia <span class="hl">DIA 7</span></h2>
+      <p>Leia o manual. Faça o teste dos 5 minutos. Monte sua mochila.</p>
+      <p>Se em 7 dias você não gostar, por qualquer motivo, um e-mail basta. Devolvemos 100% do valor. Sem pergunta e sem burocracia.</p>
+      <p><strong>O risco é todo nosso.</strong></p>
+      <div class="cta-box">
+        <a class="btn" href="#oferta" data-buy><svg aria-hidden="true"><use href="#i-cart"/></svg>QUERO MEU PROTOCOLO 72H</a>
+        <p class="selos">Acesso imediato · Garantia de 7 dias · Pagamento seguro</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 13. FAQ -->
+<section aria-labelledby="h-faq">
+  <div class="wrap">
+    <span class="dia">DIA 3 · 18:00</span>
+    <h2 id="h-faq">Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>Como eu recebo?</summary><p>O acesso é imediato. Assim que o pagamento é aprovado, você recebe um e-mail com o link da área de membros. Lá estão o e-book e todos os bônus.</p></details>
+      <details><summary>É livro físico?</summary><p>Não. É 100% digital. Mas os checklists e o Cartão de Emergência foram feitos para imprimir e deixar à mão.</p></details>
+      <details><summary>Funciona no celular?</summary><p>Sim. O e-book foi diagramado para ler no celular, sem precisar dar zoom.</p></details>
+      <details><summary>Preciso gastar muito para me preparar?</summary><p>Não. O Checklist Mochila 72h tem um nível R$ 0, só com o que você já tem em casa. Os outros níveis são opcionais.</p></details>
+      <details><summary>Isso é coisa de "fim do mundo"?</summary><p>Não. Fim do mundo é nos vídeos. Aqui são crises que já aconteceram no Brasil: apagão, enchente, falta d'água, desabastecimento.</p></details>
+      <details><summary>Serve para quem mora em apartamento?</summary><p>Sim. O manual tem orientações específicas para apartamento, como água sem bomba e elevador parado.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem a Garantia DIA 7. Mande um e-mail em até 7 dias e devolvemos 100% do valor.</p></details>
+      <!-- CONFERIR na plataforma: formas de pagamento e parcelamento -->
+      <details><summary>Quais são as formas de pagamento?</summary><p>Pix, cartão de crédito em até 6x e boleto.</p></details>
+    </div>
+    <p class="center" style="margin-top:22px">Ficou com outra dúvida? <a href="mailto:contato@SEUDOMINIO.com" data-email>Fale com a gente por e-mail</a><span class="wa" data-wa hidden> ou <a href="#" data-wa-link target="_blank" rel="noopener">pelo WhatsApp</a></span>.</p>
+  </div>
+</section>
+
+<!-- 14. FECHAMENTO -->
+<section class="alt fechamento" aria-labelledby="h-fim" data-fechamento>
+  <div class="wrap center">
+    <span class="dia">DIA 0 · AGORA</span>
+    <h2 id="h-fim">O DIA 1 <span class="hl">não avisa</span></h2>
+    <p class="lead">Em todo episódio, o "você" do Terra Paralela descobre no DIA 1 o que devia ter feito no DIA 0.</p>
+    <p class="lead"><strong>Você está no DIA 0 agora.</strong></p>
+    <div class="hud" data-hud="fim" role="group" aria-label="Seus recursos depois do Protocolo 72h" style="text-align:left">
+      <div class="hud-row" style="--c:var(--verde-agua)" data-k="agua"><svg class="hud-ico" aria-hidden="true"><use href="#i-agua"/></svg><span class="hud-label">ÁGUA</span><div class="hud-track"><div class="hud-fill"></div></div><span class="hud-pct">100%</span></div>
+      <div class="hud-row" style="--c:var(--verde)" data-k="comida"><svg class="hud-ico" aria-hidden="true"><use href="#i-comida"/></svg><span class="hud-label">COMIDA</span><div class="hud-track"><div class="hud-fill"></div></div><span class="hud-pct">100%</span></div>
+      <div class="hud-row" style="--c:var(--amarelo)" data-k="energia"><svg class="hud-ico" aria-hidden="true"><use href="#i-energia"/></svg><span class="hud-label">ENERGIA</span><div class="hud-track"><div class="hud-fill"></div></div><span class="hud-pct">100%</span></div>
+      <div class="hud-row" style="--c:var(--azul)" data-k="sinal"><svg class="hud-ico" aria-hidden="true"><use href="#i-sinal"/></svg><span class="hud-label">SINAL</span><div class="hud-track"><div class="hud-fill"></div></div><span class="hud-pct">100%</span></div>
+    </div>
+    <div class="cta-box center">
+      <a class="btn" href="#oferta" data-buy><svg aria-hidden="true"><use href="#i-cart"/></svg>QUERO MEU PROTOCOLO 72H</a>
+      <p class="selos">Acesso imediato · Garantia de 7 dias · Pagamento seguro</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 15. RODAPÉ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-brand"><img src="assets/logo.svg" width="44" height="44" loading="lazy" alt="">Terra Paralela</div>
+    <nav class="foot-links" aria-label="Links legais">
+      <a href="termos.html">Termos de Uso</a>
+      <a href="privacidade.html">Política de Privacidade (LGPD)</a>
+      <a href="mailto:contato@SEUDOMINIO.com" data-email>Contato</a>
+    </nav>
+    <p class="aviso">Conteúdo educativo. Não substitui orientação de autoridades. Em emergência, ligue para a Defesa Civil (199), os Bombeiros (193) ou o SAMU (192).</p>
+    <p class="aviso">Este site não é afiliado ao YouTube nem ao Google/Meta.</p>
+    <p>© 2026 Terra Paralela. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- Barra fixa do celular -->
+<div class="sticky" data-sticky aria-label="Comprar o Protocolo 72h">
+  <div class="sticky-preco"><s>R$ <span data-preco="de">232</span></s><b>R$ <span data-preco="por">37</span></b></div>
+  <a class="btn" href="#oferta" data-buy>QUERO MEU PROTOCOLO 72H</a>
+</div>
+
+<script>
+/* =========================================================
+   CONFIGURAÇÃO — edite só aqui
+   ========================================================= */
+const CONFIG = {
+  checkoutUrl: "https://SEU-CHECKOUT-AQUI",   // link Kiwify/Hotmart
+  precoDe: "232",
+  precoPor: "37",
+  parcelas: "6x de R$ 6,90",                     // CONFERIR com a plataforma
+  precoDepois: "47",
+  parcelasDepois: "6x de R$ 8,77",               // CONFERIR com a plataforma (usado depois do lançamento)
+  fimDoLancamento: null,                         // ex.: "2026-12-20T23:59:00-03:00"; se null, o contador NÃO aparece
+  whatsappSuporte: "",                           // só números com DDI, ex.: "5511999999999"; se vazio, esconde o botão
+  emailSuporte: "contato@SEUDOMINIO.com",
+  metaPixelId: "",                               // se vazio, não carrega
+  ga4Id: ""                                      // se vazio, não carrega
+};
+
+(function () {
+  "use strict";
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
+  const reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const temIO = "IntersectionObserver" in window;
+
+  /* ---------- Rastreamento (só carrega se houver ID) ---------- */
+  if (CONFIG.metaPixelId) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq("init", CONFIG.metaPixelId);
+    fbq("track", "PageView");
+  }
+  if (CONFIG.ga4Id) {
+    const g = document.createElement("script");
+    g.async = true; g.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(CONFIG.ga4Id);
+    document.head.appendChild(g);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag("js", new Date());
+    gtag("config", CONFIG.ga4Id); // envia page_view
+  }
+  function track(evento, dados) {
+    dados = dados || {};
+    if (window.fbq) {
+      const padrao = ["PageView", "ViewContent", "InitiateCheckout"];
+      padrao.includes(evento) ? fbq("track", evento, dados) : fbq("trackCustom", evento, dados);
+    }
+    if (window.gtag) {
+      const mapa = { ViewContent: "view_item", InitiateCheckout: "begin_checkout" };
+      gtag("event", mapa[evento] || evento, dados);
+    }
+  }
+
+  /* ---------- Preço ---------- */
+  const fmt = (n) => "R$ " + n.toFixed(2).replace(".", ",");
+  function aplicarPreco(por, parcelas) {
+    $$('[data-preco="de"]').forEach((el) => (el.textContent = CONFIG.precoDe));
+    $$('[data-preco="por"]').forEach((el) => (el.textContent = por));
+    $$('[data-preco="parcelas"]').forEach((el) => (el.textContent = parcelas));
+    const mes = parseFloat(String(por).replace(",", ".")) / 12;
+    $$('[data-preco="mes"]').forEach((el) => (el.textContent = fmt(mes)));
+  }
+  aplicarPreco(CONFIG.precoPor, CONFIG.parcelas);
+
+  /* ---------- Contador (só com data real no futuro; sem localStorage) ---------- */
+  const fim = CONFIG.fimDoLancamento ? Date.parse(CONFIG.fimDoLancamento) : NaN;
+  const contador = $("[data-contador]");
+  function encerrarLancamento() {
+    contador.hidden = true;
+    aplicarPreco(CONFIG.precoDepois, CONFIG.parcelasDepois);
+    const rot = $("[data-topbar-rotulo]");
+    if (rot) rot.textContent = "Oferta";
+  }
+  if (!isNaN(fim)) {
+    if (fim > Date.now()) {
+      const alvo = $("[data-contador-tempo]");
+      const p2 = (n) => String(n).padStart(2, "0");
+      const tick = () => {
+        const r = fim - Date.now();
+        if (r <= 0) { clearInterval(timer); encerrarLancamento(); return; }
+        const s = Math.floor(r / 1000), d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60);
+        alvo.textContent = (d > 0 ? d + "d " : "") + p2(h) + ":" + p2(m) + ":" + p2(s % 60);
+      };
+      contador.hidden = false;
+      tick();
+      const timer = setInterval(tick, 1000);
+    } else {
+      encerrarLancamento();
+    }
+  }
+
+  /* ---------- Links de compra com UTMs ---------- */
+  const PARAMS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "src", "sck"];
+  function urlCheckout() {
+    let url;
+    try { url = new URL(CONFIG.checkoutUrl); } catch (e) { return CONFIG.checkoutUrl; }
+    const atual = new URLSearchParams(location.search);
+    PARAMS.forEach((p) => { if (atual.has(p)) url.searchParams.set(p, atual.get(p)); });
+    return url.toString();
+  }
+  const destino = urlCheckout();
+  $$("[data-buy]").forEach((a) => {
+    a.href = destino;
+    a.addEventListener("click", () => track("InitiateCheckout", { value: parseFloat(CONFIG.precoPor), currency: "BRL" }));
+  });
+
+  /* ---------- Contato ---------- */
+  $$("[data-email]").forEach((a) => (a.href = "mailto:" + CONFIG.emailSuporte));
+  if (CONFIG.whatsappSuporte) {
+    $("[data-wa]").hidden = false;
+    $("[data-wa-link]").href = "https://wa.me/" + CONFIG.whatsappSuporte.replace(/\D/g, "") + "?text=" + encodeURIComponent("Oi! Tenho uma dúvida sobre o Protocolo 72h.");
+  }
+
+  /* ---------- HUD ---------- */
+  function setHud(hud, valores, atraso) {
+    atraso = atraso || 0;
+    $$(".hud-row", hud).forEach((row, i) => {
+      const k = row.dataset.k;
+      if (!(k in valores)) return;
+      const v = Math.max(0, Math.min(100, Math.round(valores[k])));
+      const aplicar = () => {
+        row.querySelector(".hud-fill").style.setProperty("--v", v / 100);
+        animarNumero(row.querySelector(".hud-pct"), v);
+        row.classList.toggle("baixo", v <= 30);
+      };
+      if (reduz || !atraso) aplicar(); else setTimeout(aplicar, i * atraso);
+    });
+  }
+  function animarNumero(el, alvo) {
+    const ini = parseInt(el.textContent, 10) || 0;
+    if (reduz || ini === alvo) { el.textContent = alvo + "%"; return; }
+    const t0 = performance.now(), dur = 900;
+    const passo = (t) => {
+      const p = Math.min(1, (t - t0) / dur);
+      el.textContent = Math.round(ini + (alvo - ini) * (1 - Math.pow(1 - p, 3))) + "%";
+      if (p < 1) requestAnimationFrame(passo);
+    };
+    requestAnimationFrame(passo);
+  }
+
+  // Hero: começa cheio e cai em sequência, uma vez só
+  const hudHero = $('[data-hud="hero"]');
+  const quedaHero = { agua: 38, comida: 54, energia: 12, sinal: 0 };
+  if (reduz) setHud(hudHero, quedaHero);
+  else setTimeout(() => setHud(hudHero, quedaHero, 550), 700);
+
+  // Fechamento: começa vazio e sobe até 100% ao aparecer
+  const hudFim = $('[data-hud="fim"]');
+  setHud(hudFim, { agua: 0, comida: 0, energia: 0, sinal: 0 });
+  const cheio = { agua: 100, comida: 100, energia: 100, sinal: 100 };
+  if (temIO && !reduz) {
+    const io = new IntersectionObserver((ents) => {
+      if (ents.some((e) => e.isIntersecting)) { setHud(hudFim, cheio, 350); io.disconnect(); }
+    }, { threshold: 0.4 });
+    io.observe(hudFim);
+  } else setHud(hudFim, cheio);
+
+  /* ---------- Quiz ---------- */
+  const PERGUNTAS = [
+    {
+      q: "A luz acabou às 20h e a geladeira desligou. Quanto tempo a comida aguenta segura lá dentro com a porta fechada?",
+      opts: [
+        { t: "30 minutos", pts: 8, hud: { comida: 30, energia: 40 } },
+        { t: "Cerca de 4 horas", pts: 34, ok: true, hud: { comida: 90, energia: 70 } },
+        { t: "2 dias", pts: 0, hud: { comida: 10, energia: 35 } }
+      ],
+      porque: "Com a porta fechada, a geladeira segura o frio por cerca de 4 horas. Depois disso, carne, leite e sobras entram na zona de risco. O freezer cheio aguenta mais. Abrir a porta toda hora joga esse tempo fora."
+    },
+    {
+      q: "Quanta água sua família precisa guardar para 3 dias?",
+      opts: [
+        { t: "1 garrafa de 2 L por pessoa", pts: 8, hud: { agua: 30 } },
+        { t: "Cerca de 4 litros por pessoa por dia (beber + higiene básica)", pts: 33, ok: true, hud: { agua: 95 } },
+        { t: "Não precisa, a caixa-d'água resolve", pts: 0, hud: { agua: 10 } }
+      ],
+      porque: "A referência é cerca de 4 litros por pessoa por dia: uns 2 para beber, o resto para comida e higiene. Para 3 pessoas em 3 dias, são uns 36 litros. E a caixa-d'água pode secar rápido se a bomba ou o abastecimento param."
+    },
+    {
+      q: "A rede de celular está congestionada. O que tem mais chance de chegar?",
+      opts: [
+        { t: "Ligação", pts: 8, hud: { sinal: 30, energia: 35 } },
+        { t: "SMS / mensagem de texto curta", pts: 33, ok: true, hud: { sinal: 90, energia: 85 } },
+        { t: "Chamada de vídeo", pts: 0, hud: { sinal: 5, energia: 15 } }
+      ],
+      porque: "Mensagem de texto curta usa muito menos rede que uma ligação, e fica na fila até conseguir passar. Ligação e vídeo disputam a rede com todo mundo ao mesmo tempo e ainda gastam sua bateria."
+    }
+  ];
+  const RESULTADOS = [
+    { max: 40, titulo: "NÃO PASSOU DO DIA 1", texto: "Sem drama: quase todo mundo erra essas. A boa notícia é que dá para resolver com o que você já tem em casa. Só precisa saber o quê." },
+    { max: 75, titulo: "POR UM FIO", texto: "Você tem uma noção, mas um detalhe errado no DIA 1 vira problema no DIA 2. Faltam poucas peças para o plano fechar." },
+    { max: 100, titulo: "SOBREVIVENTE (quase)", texto: "Mandou bem. Mas 3 perguntas não são 72 horas. Enchente, calor extremo, Pix fora do ar, idosos e pets: ainda tem muita coisa que ninguém te conta." }
+  ];
+
+  const quiz = $("[data-quiz]");
+  const hudQuiz = $('[data-hud="quiz"]');
+  const estado = { i: 0, nota: 0, hud: { agua: 50, comida: 50, energia: 50, sinal: 50 } };
+  setHud(hudQuiz, estado.hud);
+
+  function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+  function renderPergunta() {
+    const p = PERGUNTAS[estado.i];
+    quiz.innerHTML =
+      '<p class="quiz-step">PERGUNTA ' + (estado.i + 1) + " DE " + PERGUNTAS.length + "</p>" +
+      '<p class="quiz-q" id="quiz-q" tabindex="-1">' + esc(p.q) + "</p>" +
+      '<div class="quiz-opts" role="group" aria-labelledby="quiz-q">' +
+      p.opts.map((o, j) => '<button type="button" class="opt" data-j="' + j + '">' + esc(o.t) + "</button>").join("") +
+      "</div>" +
+      '<div class="feedback" data-feedback hidden></div>';
+    $$(".opt", quiz).forEach((b) => b.addEventListener("click", responder));
+  }
+
+  function responder(ev) {
+    const p = PERGUNTAS[estado.i];
+    const j = +ev.currentTarget.dataset.j;
+    const o = p.opts[j];
+    estado.nota += o.pts;
+    Object.assign(estado.hud, o.hud);
+    setHud(hudQuiz, estado.hud);
+    $$(".opt", quiz).forEach((b, k) => {
+      b.disabled = true;
+      if (p.opts[k].ok) b.classList.add("certa");
+      else if (k === j) b.classList.add("errada");
+    });
+    const fb = $("[data-feedback]", quiz);
+    const ultima = estado.i === PERGUNTAS.length - 1;
+    fb.innerHTML = "<p style=\"margin:0 0 4px\"><strong>" + (o.ok ? "✅ Isso!" : "❌ Não exatamente.") + "</strong> " + esc(p.porque) + "</p>" +
+      '<button type="button" class="btn-sec" data-next>' + (ultima ? "Ver minha nota" : "Próxima pergunta") + "</button>";
+    fb.hidden = false;
+    const next = $("[data-next]", fb);
+    next.addEventListener("click", () => {
+      estado.i++;
+      if (estado.i < PERGUNTAS.length) { renderPergunta(); $("#quiz-q").focus({ preventScroll: true }); }
+      else renderResultado();
+    });
+    next.focus({ preventScroll: true });
+  }
+
+  function renderResultado() {
+    const nota = Math.min(100, estado.nota);
+    const r = RESULTADOS.find((x) => nota <= x.max);
+    quiz.innerHTML =
+      '<div class="resultado">' +
+      '<p class="quiz-step">SUA NOTA</p>' +
+      '<p class="nota" id="quiz-nota" tabindex="-1">' + nota + "<small>/100</small></p>" +
+      '<p class="virada" style="margin:4px 0 16px">' + r.titulo + "</p>" +
+      "<p>" + r.texto + "</p>" +
+      '<div class="acoes">' +
+      '<a class="btn-sec" href="#oferta">Ver como chegar a 100</a>' +
+      '<button type="button" class="btn-sec btn-ghost" data-share>Compartilhar minha nota</button>' +
+      "</div>" +
+      '<span class="copiado" data-copiado role="status"></span>' +
+      '<button type="button" class="btn-sec btn-ghost" data-refazer style="font-size:.85rem;min-height:44px">Refazer o teste</button>' +
+      "</div>";
+    $("#quiz-nota").focus({ preventScroll: true });
+    track("quiz_complete", { score: nota });
+
+    $("[data-share]", quiz).addEventListener("click", async () => {
+      const link = location.origin + location.pathname;
+      const texto = "Tirei " + nota + " no teste 'Você sobreviveria 72h?' do Terra Paralela 👀";
+      const aviso = $("[data-copiado]", quiz);
+      if (navigator.share) {
+        try { await navigator.share({ title: "Você sobreviveria 72h?", text: texto, url: link }); return; } catch (e) { if (e && e.name === "AbortError") return; }
+      }
+      try { await navigator.clipboard.writeText(texto + " " + link); aviso.textContent = "Link copiado! Agora é só colar."; }
+      catch (e) { aviso.textContent = texto + " " + link; }
+    });
+    $("[data-refazer]", quiz).addEventListener("click", () => {
+      estado.i = 0; estado.nota = 0; estado.hud = { agua: 50, comida: 50, energia: 50, sinal: 50 };
+      setHud(hudQuiz, estado.hud); renderPergunta(); $("#quiz-q").focus({ preventScroll: true });
+    });
+  }
+  renderPergunta();
+
+  /* ---------- Bônus aparecendo um a um ---------- */
+  const inv = $("[data-inventario]");
+  $$(".slot", inv).forEach((s, i) => (s.style.transitionDelay = i * 160 + "ms"));
+  if (temIO && !reduz) {
+    const io = new IntersectionObserver((ents) => {
+      if (ents.some((e) => e.isIntersecting)) { inv.classList.add("aberto"); io.disconnect(); }
+    }, { threshold: 0.15 });
+    io.observe(inv);
+  } else inv.classList.add("aberto");
+
+  /* ---------- ViewContent na oferta ---------- */
+  const oferta = $("[data-oferta]");
+  if (temIO) {
+    const io = new IntersectionObserver((ents) => {
+      if (ents.some((e) => e.isIntersecting)) { track("ViewContent", { content_name: "Protocolo 72h", value: parseFloat(CONFIG.precoPor), currency: "BRL" }); io.disconnect(); }
+    }, { threshold: 0.3 });
+    io.observe(oferta);
+  }
+
+  /* ---------- Barra fixa do celular ---------- */
+  const sticky = $("[data-sticky]");
+  if (temIO) {
+    let heroVisivel = true, ofertaVisivel = false, quizVisivel = false;
+    const atualiza = () => {
+      const on = !heroVisivel && !ofertaVisivel && !quizVisivel;
+      sticky.classList.toggle("on", on);
+      sticky.inert = !on;
+    };
+    sticky.inert = true;
+    new IntersectionObserver((e) => { heroVisivel = e[0].isIntersecting; atualiza(); }).observe($("[data-hero]"));
+    new IntersectionObserver((e) => { ofertaVisivel = e[0].isIntersecting; atualiza(); }, { threshold: 0.2 }).observe($(".oferta-card"));
+    // o quiz tem botões próprios perto do rodapé da tela: a barra some para não cobri-los
+    new IntersectionObserver((e) => { quizVisivel = e[0].isIntersecting; atualiza(); }).observe($(".quiz"));
+  }
+})();
+</script>
+</body>
+</html>
